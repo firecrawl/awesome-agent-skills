@@ -645,6 +645,13 @@ Domain-specific knowledge for Azure SDK and Foundry development.
 </details>
 
 <details>
+<summary><h3 style="display:inline">Education & Learning</h3></summary>
+
+- **[GarethManning/claude-education-skills](https://github.com/GarethManning/claude-education-skills)** - 100 evidence-based teaching skills across 14 pedagogical domains.
+
+</details>
+
+<details>
 <summary><h3 style="display:inline">Other</h3></summary>
 
 - **[materials-simulation-skills](https://github.com/HeshamFS/materials-simulation-skills)** - Agent skills for computational materials science: numerical stability, time-stepping, linear solvers, mesh generation, simulation validation, parameter optimization, and post-processing
